@@ -433,6 +433,45 @@
                     },
                     "log": "* Changed: Overhauled the progress display when performing an update\n* Added: Included some details of the update system to the developer guide\n* Database: Updated to 2026-07-29"
                 },
+                "4.16.0": {
+                    "configFiles": {
+                        "0": "user-config.json",
+                        "1": "user-config.json.old",
+                        "2": "user-variables.json"
+                    },
+                    "coreFiles": {
+                        "default-dark.css": {
+                            "digest": "e94f545480d455678edcb15e24f867714be7fda99dc9e54838075e67"
+                        },
+                        "default-light.css": {
+                            "digest": "7b258e5a9b25fd86d31fa16c87b57745ab83be54b3c3c3f7e1a179eb"
+                        },
+                        "milodb": {
+                            "digest": "f4fd54d6dff1532fc29cfb880b5cb2c182fa1e05d5008e8547c4054d",
+                            "exe": true
+                        },
+                        "milodb-changelog.md": {
+                            "digest": "ce66fae4880c396ec2651376b41feb600a2c22aa77a23be1ea2d985f"
+                        },
+                        "milodb-manifest.ver": {
+                            "digest": "fce808242d5a5968ebf7b06183a92e530bb15f4293ab9db1a075ba2a"
+                        },
+                        "milodb-teases.dat": {
+                            "digest": "4cd3765046ab79bb37a063d92535e2354ceee6cca5e75a246b406271"
+                        },
+                        "milodb-thumbs.dat": {
+                            "digest": "08a0f2a2e10e990c5742aef34d27e9af0ad3ae9ab572bc7e2b67b808"
+                        },
+                        "milodb-user-guide.pdf": {
+                            "digest": "051e09fe72568bf27782103dc89dbb23a713de241e6ca49508ddf9da"
+                        }
+                    },
+                    "date": "2026-12-07",
+                    "launchFiles": {
+                        "linux": "milodb"
+                    },
+                    "log": "* Fixed: Progress dialogs during update now appear in the middle of the application, mostly\n* Database: Sanitised Unicode characters U\\+2000 to U\\+200D\n* Database: Updated to 2026-08-30"
+                },
                 "4.2.0": {
                     "configFiles": {
                         "0": "user-config.json",
@@ -1167,6 +1206,44 @@
                         "win32": "milodb.exe"
                     },
                     "log": "* Changed: Overhauled the progress display when performing an update\n* Added: Included some details of the update system to the developer guide\n* Database: Updated to 2026-07-29"
+                },
+                "4.16.0": {
+                    "configFiles": {
+                        "0": "user-config.json",
+                        "1": "user-config.json.old",
+                        "2": "user-variables.json"
+                    },
+                    "coreFiles": {
+                        "default-dark.css": {
+                            "digest": "e94f545480d455678edcb15e24f867714be7fda99dc9e54838075e67"
+                        },
+                        "default-light.css": {
+                            "digest": "7b258e5a9b25fd86d31fa16c87b57745ab83be54b3c3c3f7e1a179eb"
+                        },
+                        "milodb-changelog.md": {
+                            "digest": "ce66fae4880c396ec2651376b41feb600a2c22aa77a23be1ea2d985f"
+                        },
+                        "milodb-manifest.ver": {
+                            "digest": "cfb888c106647259d48420362e8351e726f6e0ef5b8b62a98b53e185"
+                        },
+                        "milodb-teases.dat": {
+                            "digest": "4cd3765046ab79bb37a063d92535e2354ceee6cca5e75a246b406271"
+                        },
+                        "milodb-thumbs.dat": {
+                            "digest": "08a0f2a2e10e990c5742aef34d27e9af0ad3ae9ab572bc7e2b67b808"
+                        },
+                        "milodb-user-guide.pdf": {
+                            "digest": "051e09fe72568bf27782103dc89dbb23a713de241e6ca49508ddf9da"
+                        },
+                        "milodb.exe": {
+                            "digest": "60e75267dedf246543b15130bbb3d936cf804e30f00972858a4ed225"
+                        }
+                    },
+                    "date": "2026-12-07",
+                    "launchFiles": {
+                        "win32": "milodb.exe"
+                    },
+                    "log": "* Fixed: Progress dialogs during update now appear in the middle of the application, mostly\n* Database: Sanitised Unicode characters U\\+2000 to U\\+200D\n* Database: Updated to 2026-08-30"
                 },
                 "4.2.0": {
                     "configFiles": {
